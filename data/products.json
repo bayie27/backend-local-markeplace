@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Used Study Table",
+    "price": 1500,
+    "category": "Furniture",
+    "description": "Solid wooden study table in good condition. Slightly used with minor scratches on the surface. Perfect for students or home office setups. Dimensions: 120cm x 60cm x 75cm.",
+    "seller": "Maria"
+  },
+  {
+    "id": 2,
+    "name": "Vintage Acoustic Guitar",
+    "price": 3200,
+    "category": "Music",
+    "description": "A beautiful acoustic guitar with warm, rich tones. Has been played for 2 years and well-maintained. Comes with a soft case and extra set of strings. Great for beginners and intermediate players.",
+    "seller": "Carlos"
+  },
+  {
+    "id": 3,
+    "name": "Casio Scientific Calculator",
+    "price": 450,
+    "category": "Electronics",
+    "description": "Casio FX-991ES Plus scientific calculator. Fully functional, battery replaced recently. Ideal for high school and college students. No scratches on the display.",
+    "seller": "Ana"
+  },
+  {
+    "id": 4,
+    "name": "Handmade Beaded Bracelet Set",
+    "price": 250,
+    "category": "Accessories",
+    "description": "Set of 5 handmade beaded bracelets using locally sourced materials. Each piece is unique and crafted with love. Available in various color combinations. Makes a great gift!",
+    "seller": "Liza"
+  },
+  {
+    "id": 5,
+    "name": "2nd Hand Laptop Stand",
+    "price": 350,
+    "category": "Electronics",
+    "description": "Aluminum adjustable laptop stand, compatible with 11 to 17 inch laptops. Lightweight and foldable, perfect for work from home setups. Slight discoloration on the base but fully functional.",
+    "seller": "Rico"
+  },
+  {
+    "id": 6,
+    "name": "Yoga Mat",
+    "price": 800,
+    "category": "Sports",
+    "description": "Non-slip yoga mat with carrying strap. 6mm thickness, perfect for comfort during workouts. Color: Purple. Barely used, in excellent condition.",
+    "seller": "Jessica"
+  },
+  {
+    "id": 7,
+    "name": "Used College Textbooks Bundle",
+    "price": 2500,
+    "category": "Books",
+    "description": "Bundle of 4 college textbooks: Biology, Chemistry, Physics, and Mathematics. All highlighted and annotated for easy reference. Great condition.",
+    "seller": "John"
+  },
+  {
+    "id": 8,
+    "name": "Portable Phone Charger",
+    "price": 600,
+    "category": "Electronics",
+    "description": "20000mAh power bank with dual USB ports. Fast charging enabled. Compatible with all smartphones. Only used twice.",
+    "seller": "Alex"
+  },
+  {
+    "id": 9,
+    "name": "Vintage Wall Clock",
+    "price": 1200,
+    "category": "Home Decor",
+    "description": "Antique wooden wall clock with Roman numerals. Mechanism works perfectly, keeps accurate time. A beautiful addition to any room.",
+    "seller": "Patricia"
+  },
+  {
+    "id": 10,
+    "name": "Skateboard",
+    "price": 1800,
+    "category": "Sports",
+    "description": "Professional quality skateboard with grip tape and ball bearings. Well-maintained with smooth ride. Perfect for beginners and experienced riders.",
+    "seller": "David"
+  },
+  {
+    "id": 11,
+    "name": "Apple iPhone 17 Pro Max 2TB",
+    "price": 88000,
+    "category": "Electronics",
+    "description": "fully paid, lady-owned, parang bnew",
+    "seller": "Ser Meloi"
+  }
+]
