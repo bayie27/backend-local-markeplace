@@ -7,9 +7,14 @@
   "type": "commonjs",
   "main": "app.js",
   "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js",
     "start:dev": "npx nodemon server.js",
     "start:prod": "cross-env NODE_ENV=production node server.js",
     "debug": "ndb server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
